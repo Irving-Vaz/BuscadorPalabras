@@ -11,7 +11,7 @@
     "dev": "webpack serve --open",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
-    "build2": "babel src -d controller --watch"
+    "build2": "webpack --mode production"
   },
   "devDependencies": {
     "@babel/cli": "^8.0.4",
