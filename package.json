@@ -9,7 +9,7 @@
   "scripts": {
     "build": "webpack",
     "dev": "webpack serve --open",
-    "predeploy": "npm run build",
+    "predeploy": "npm run build2",
     "deploy": "gh-pages -d dist",
     "build2": "webpack --mode production"
   },
